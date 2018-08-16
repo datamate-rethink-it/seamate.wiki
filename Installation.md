@@ -1,6 +1,6 @@
 Before proceeding with the installation, we recommend backing up the Seahub folder in the current Seafile Server folder ~/seafile-server-latest/.
 
-Please also check the compatability list below.
+Please also check the compatability list.
 
 ### FTP
 1. Pick the right branch for your seafile version from GitHub. Branches are named x.x_y.y.y_x86-64 (x.x being the version of Seamate, y.y.y indicating the Seafile version).
