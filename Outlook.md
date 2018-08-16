@@ -1,4 +1,3 @@
-## Outlook
 Seamate is a first step, but there are many ideas for extensions:
 * Multiple login designs
 * Email template customization
