@@ -11,6 +11,6 @@ As a rule, a Seamate version that works with the community server also works nic
 n.a = not available 
 ### Seafile Server Professional Edition
 
-| Seafile 6.3.3     | Seafile 6.3.2     | Seafile 6.3.1     | Seafile 6.3.0       | Seafile 6.2.x     | Seafile 6.1.x       | Seafile 5.x       |
-| ----              | ----              | -----             | ----               | ----             | ---                | ---                 |
-| Seamate 1.1    | Seamate 1.1          | untested     | Seamate 1.0         | untested          | untested            | untested            |  
+| Seafile | 6.3.4 | 6.3.3 | 6.3.2 | 6.3.1 | 6.3.0 | 6.2.x    | <6.1     |
+|---------|-------|-------|-------|-------|-------|----------|----------|
+| Seamate | 1.1   | 1.1   | 1.1   | 1.0   | 1.0   | untested | untested |
