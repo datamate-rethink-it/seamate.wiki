@@ -27,8 +27,8 @@ Additionally, the following two elements can be modified in the main element (th
 
 The custom CSS field in the Branding box can be used to manipulate any other CSS classes not addressed by Seamate. Any specification must be made in [common CSS syntax](https://www.w3schools.com/css/css_syntax.asp).
 
-## Other Pages
+## More Topics
 * https://github.com/datamate-rethink-it/seamate/wiki/Compatability-list
 * https://github.com/datamate-rethink-it/seamate/wiki/Installation
 * https://github.com/datamate-rethink-it/seamate/wiki/Outlook
-* https://github.com/datamate-rethink-it/seamate/wiki/Technical-implications
+* https://github.com/datamate-rethink-it/seamate/wiki/Technical-implementation
