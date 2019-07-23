@@ -2,6 +2,9 @@ Seamate is an add-on for [Seahub](https://github.com/haiwen/seahub), the web int
 
 It integrates in the global settings of Seahub and requires no coding knowledge whatsoever. Modifying Seahub to meet your personal / corporate standards is no more than changing a few field values in the familiar Seahub settings.
 
+> Important hint:
+The development of this github-project was stopped. A new version (compatible with Seafile 6.3 and 7.x) and all future developments can be found at https://www.datamate.org/seafile/seamate.
+
 ## Use
 Open Seahub's admin panel, click on Settings and scroll down to the Branding section.
 
